@@ -8,14 +8,14 @@ It is a fork of [LeetSRS](https://github.com/mattcdrake/LeetSRS) by Matt Drake, 
 
 1. **Solve a problem on neetcode.io.** When your submission is accepted, the NeetSRS panel opens from the editor toolbar.
 2. **Rate your recall.** Choose **Again**, **Hard**, **Good**, or **Easy**, or press 1–4. Each rating shows when the problem will come back.
-3. **Return for review.** Open the extension: **Home** shows problems that are due, **Calendar** shows the next four weeks, and **Roadmaps** follows Blind 75, NeetCode 150, NeetCode 250 or Grind 75.
+3. **Return for review.** Open the extension: **Home** shows problems that are due, **Calendar** shows the next four weeks, and **Roadmaps** follows Blind 75, NeetCode 150 or NeetCode 250.
 
 NeetSRS schedules reviews with the [FSRS algorithm](https://github.com/open-spaced-repetition/ts-fsrs). Your data stays in the browser; export or import a backup from Settings, or in Firefox sign in with GitHub to sync it through a secret Gist.
 
 ## Differences from LeetSRS
 
 - Runs on neetcode.io only. Problems keep their LeetCode numbers and use NeetCode's titles and links.
-- The catalog holds the 1,104 problems NeetCode hosts. Grind 75 lists 71 problems, because NeetCode does not host the other four.
+- The catalog and roadmaps come from neetcode.io alone. It holds the 951 problems NeetCode gives a LeetCode number; Pro problems without one are left out. LeetSRS's Grind 75 roadmap is removed.
 - GitHub Gist sync works in Firefox only, through NeetSRS's own sign-in server. Chrome builds from source have no fixed sign-in address.
 - leetcode.cn support, the store rating prompt and the release announcement are removed.
 
@@ -54,7 +54,7 @@ GitHub sync signs in through `backend/worker.ts`, a Cloudflare Worker at `https:
 
 ## Problem data
 
-`node scripts/build-catalog.mjs` rebuilds `public/data/neetcode-catalog-v1.json` from the problem list in neetcode.io's site bundle and LeetSRS's catalog, and drops roadmap entries NeetCode does not host. Installed copies download the catalog from this repository's `main` branch when it changes.
+`node scripts/build-catalog.mjs` rebuilds `public/data/neetcode-catalog-v1.json` and the Blind 75, NeetCode 150 and NeetCode 250 roadmaps from the problem list in neetcode.io's site bundle. Installed copies download the catalog from this repository's `main` branch when it changes.
 
 ## Development
 

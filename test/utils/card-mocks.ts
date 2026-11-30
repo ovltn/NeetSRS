@@ -13,9 +13,7 @@ export function buildCatalogProblem(overrides: Partial<CatalogProblem> = {}): Ca
   return {
     slug: 'two-sum',
     title: 'Two Sum',
-    translatedTitle: '两数之和',
     isPaidOnly: false,
-    topics: ['array'],
     sources: ['neetcode.io'],
     frontendId: '1',
     difficulty: 'easy',

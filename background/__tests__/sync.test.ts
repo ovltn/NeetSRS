@@ -154,8 +154,8 @@ describe('whole-document Gist sync', () => {
       const remote = {
         ...local,
         settings: { theme: 'light' as const },
-        activeRoadmapId: 'grind-75' as const,
-        roadmapSkips: { 'grind-75': ['2'] },
+        activeRoadmapId: 'neetcode-150' as const,
+        roadmapSkips: { 'neetcode-150': ['2'] },
         dataUpdatedAt: remoteTime,
       };
       await replaceLearningDocument(document);

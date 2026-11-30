@@ -27,8 +27,8 @@ beforeEach(async () => {
 
 describe('document transfers through background commands', () => {
   it('round-trips roadmap choices through export/import and clears them on reset', async () => {
-    await getRegisteredBackground().setActiveRoadmap('grind-75');
-    await getRegisteredBackground().setRoadmapProblemSkipped('grind-75', '1', true);
+    await getRegisteredBackground().setActiveRoadmap('neetcode-150');
+    await getRegisteredBackground().setRoadmapProblemSkipped('neetcode-150', '1', true);
     const document = await readLearningDocument();
     const exported = JSON.stringify(document, null, 2);
     await getRegisteredBackground().resetAllData();
@@ -36,8 +36,8 @@ describe('document transfers through background commands', () => {
 
     await getRegisteredBackground().importData(exported);
     expect(await readLearningDocument()).toEqual(document);
-    expect(document.activeRoadmapId).toBe('grind-75');
-    expect(document.roadmapSkips).toEqual({ 'grind-75': ['1'] });
+    expect(document.activeRoadmapId).toBe('neetcode-150');
+    expect(document.roadmapSkips).toEqual({ 'neetcode-150': ['1'] });
   });
 
   it('retains all data after a rejected import and accepts a later edit', async () => {

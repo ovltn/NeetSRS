@@ -7,11 +7,9 @@ import type { CatalogProblem } from '@/shared/catalog';
 const twoSum: CatalogProblem = {
   frontendId: '1',
   title: 'Two Sum',
-  translatedTitle: '两数之和',
   slug: 'two-sum',
   difficulty: 'easy',
   isPaidOnly: false,
-  topics: ['array', 'hash-table'],
   sources: ['neetcode.io'],
 };
 const oldProblem: CatalogProblem = { ...twoSum, frontendId: '2', slug: 'old-problem' };

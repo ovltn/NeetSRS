@@ -7,11 +7,9 @@ import { type SiteDomain, siteDomainSchema } from '@/shared/site-domain';
 export const catalogProblemSchema = z.looseObject({
   frontendId: z.string().min(1),
   title: z.string(),
-  translatedTitle: z.string().nullable(),
   slug: z.string().min(1),
   difficulty: z.enum(['easy', 'medium', 'hard']),
   isPaidOnly: z.boolean(),
-  topics: z.array(z.string()),
   sources: z.array(siteDomainSchema),
   youtubeUrl: z
     .string()

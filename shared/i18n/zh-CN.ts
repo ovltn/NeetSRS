@@ -1,11 +1,9 @@
 import { Rating } from 'ts-fsrs';
 import type { Translations } from './index';
-import { getTopicLabel } from './topic-labels';
 
 // Simplified Chinese translations
 const zhCN: Translations = {
   youtubeSolution: '在 YouTube 观看 NeetCode 题解',
-  topicLabel: (topic: string) => getTopicLabel(topic, 'zh-CN'),
   syncNotices: {
     missingBackup: '此 Gist 不含 NeetSRS 备份。请在设置中选择其他 Gist。',
     creationFailed: 'GitHub 未返回已创建 Gist 的 ID。重试前请检查你的 Gist。',
@@ -27,7 +25,7 @@ const zhCN: Translations = {
     title: 'NeetSRS 1.0',
     eyebrow: '版本亮点',
     roadmapsTitle: '下一题，有方向',
-    roadmapsDescription: '跟随 Blind 75、NeetCode 150/250 或 Grind 75 规划练习，用间隔重复持续复习。',
+    roadmapsDescription: '跟随 Blind 75 或 NeetCode 150/250 规划练习，用间隔重复持续复习。',
     calendarTitle: '复习安排，一目了然',
     calendarDescription: '在全新的日历中查看即将到来的复习。',
     syncTitle: 'GitHub 同步更简单',

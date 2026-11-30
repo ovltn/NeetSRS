@@ -1,10 +1,8 @@
 import { Rating } from 'ts-fsrs';
-import { getTopicLabel } from './topic-labels';
 
 // English translations (base language - all other translations must match this structure)
 const en = {
   youtubeSolution: 'Watch NeetCode solution on YouTube',
-  topicLabel: (topic: string) => getTopicLabel(topic, 'en'),
   // App branding
   syncNotices: {
     missingBackup: 'The Gist contains no NeetSRS backup. Choose another Gist in Settings.',
@@ -28,7 +26,7 @@ const en = {
     eyebrow: 'What’s new',
     roadmapsTitle: 'A plan for your next problem',
     roadmapsDescription:
-      'Follow Blind 75, NeetCode 150/250, or Grind 75. Find your next problem and keep it fresh with spaced repetition.',
+      'Follow Blind 75 or NeetCode 150/250. Find your next problem and keep it fresh with spaced repetition.',
     calendarTitle: 'See your reviews ahead',
     calendarDescription: 'Your new calendar puts upcoming reviews in one place.',
     syncTitle: 'Easier GitHub sync',

@@ -150,8 +150,8 @@ it('updates empty-queue recommendations for skips and the active roadmap', async
   expect(await within(section).findByRole('link', { name: '3. Longest Substring' })).toBeInTheDocument();
   expect(within(section).getByText('0 / 75 reviewed')).toBeInTheDocument();
 
-  await act(async () => background.setActiveRoadmap('grind-75'));
-  expect(await within(section).findByText('Grind 75')).toBeInTheDocument();
+  await act(async () => background.setActiveRoadmap('neetcode-150'));
+  expect(await within(section).findByText('NeetCode 150')).toBeInTheDocument();
   expect(await within(section).findByRole('link', { name: '1. Two Sum' })).toBeInTheDocument();
   await act(async () => background.setActiveRoadmap(null));
   await waitFor(() => expect(screen.queryByRole('region', { name: 'Current roadmap' })).not.toBeInTheDocument());
