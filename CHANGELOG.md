@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.2 (2026-12-01)
+
+### Features
+
+- The catalog and the Blind 75, NeetCode 150 and NeetCode 250 roadmaps are built from neetcode.io alone, so the roadmaps now follow NeetCode's lists.
+
+### Removed
+
+- The Grind 75 roadmap.
+- The 153 NeetCode Pro problems that neetcode.io gives no LeetCode number; the catalog now holds 951 problems.
+- Problem topics and Chinese problem titles, which came from LeetSRS's catalog and were not shown.
+
 ## 0.2.1 (2026-11-30)
 
 Synced with [LeetSRS 1.7.3](https://github.com/mattcdrake/LeetSRS/releases/tag/v1.7.3).
