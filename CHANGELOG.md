@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 (2026-11-30)
+
+Synced with [LeetSRS 1.7.3](https://github.com/mattcdrake/LeetSRS/releases/tag/v1.7.3).
+
+### Bug Fixes
+
+- Signing in to GitHub shows GitHub's account picker, so you can switch accounts after signing out.
+
 ## 0.2.0 (2026-11-25)
 
 ### Features
