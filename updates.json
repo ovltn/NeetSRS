@@ -16,6 +16,11 @@
           "version": "0.2.1",
           "update_link": "https://github.com/ovltn/NeetSRS/releases/download/v0.2.1/neetsrs-0.2.1.xpi",
           "update_hash": "sha256:97fa36627e676ddfdc9175b0394bdae0bc832e5b51fd475527e886755e3680d9"
+        },
+        {
+          "version": "0.2.2",
+          "update_link": "https://github.com/ovltn/NeetSRS/releases/download/v0.2.2/neetsrs-0.2.2.xpi",
+          "update_hash": "sha256:35ada905c95043705267a9fe9f9f347d3eb230ad07bd4ed4237a212bd94c5867"
         }
       ]
     }
